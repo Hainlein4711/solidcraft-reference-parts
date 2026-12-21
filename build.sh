@@ -9,5 +9,5 @@ wasm-tools component new crate/target/wasm32-unknown-unknown/release/reference_p
 "$CLI" plugin check reference-parts
 "$CLI" plugin test reference-parts --require-cases
 rm -f reference-parts.zip
-(cd reference-parts && zip -rq ../reference-parts.zip plugin.json reference-parts.wasm icons)
+(cd reference-parts && zip -rq ../reference-parts.zip plugin.json reference-parts.wasm icons choices)
 echo "done: reference-parts.zip"

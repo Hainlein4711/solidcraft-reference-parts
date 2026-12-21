@@ -1,7 +1,7 @@
 {
   "id": "reference-parts",
   "name": "Reference Parts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "min_host_version": "0.68.0",
   "description": "Dimensionally accurate placeholder bodies of common electronics - boards, fans, batteries, displays, NEMA steppers - with holes and connector keep-outs, to design enclosures and mounts around.",
   "capabilities": [
@@ -53,34 +53,42 @@
               "oneOf": [
                 {
                   "const": "rpi-5",
-                  "title": "Raspberry Pi 5 (reference model)"
+                  "title": "Raspberry Pi 5 (reference model)",
+                  "x-solidcraft-image": "choices/board-rpi-5.png"
                 },
                 {
                   "const": "rpi-4b",
-                  "title": "Raspberry Pi 4 Model B (reference model)"
+                  "title": "Raspberry Pi 4 Model B (reference model)",
+                  "x-solidcraft-image": "choices/board-rpi-4b.png"
                 },
                 {
                   "const": "rpi-zero-2w",
-                  "title": "Raspberry Pi Zero 2 W (reference model)"
+                  "title": "Raspberry Pi Zero 2 W (reference model)",
+                  "x-solidcraft-image": "choices/board-rpi-zero-2w.png"
                 },
                 {
                   "const": "rpi-pico",
-                  "title": "Raspberry Pi Pico (reference model)"
+                  "title": "Raspberry Pi Pico (reference model)",
+                  "x-solidcraft-image": "choices/board-rpi-pico.png"
                 },
                 {
                   "const": "arduino-uno-r3",
-                  "title": "Arduino Uno R3 (reference model)"
+                  "title": "Arduino Uno R3 (reference model)",
+                  "x-solidcraft-image": "choices/board-arduino-uno-r3.png"
                 },
                 {
                   "const": "arduino-nano",
-                  "title": "Arduino Nano (reference model)"
+                  "title": "Arduino Nano (reference model)",
+                  "x-solidcraft-image": "choices/board-arduino-nano.png"
                 },
                 {
                   "const": "esp32-devkitc",
-                  "title": "ESP32-DevKitC V4 (reference model)"
+                  "title": "ESP32-DevKitC V4 (reference model)",
+                  "x-solidcraft-image": "choices/board-esp32-devkitc.png"
                 }
               ],
-              "x-solidcraft-section": "Board & keep-outs"
+              "x-solidcraft-section": "Board & keep-outs",
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             },
             "components": {
               "type": "boolean",
@@ -97,7 +105,8 @@
               "x-solidcraft-visible-when": {
                 "field": "components",
                 "eq": true
-              }
+              },
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             }
           },
           "x-solidcraft-submit-label": "Place Board",
@@ -150,7 +159,8 @@
                   "title": "140 mm"
                 }
               ],
-              "x-solidcraft-section": "Fan dimensions"
+              "x-solidcraft-section": "Fan dimensions",
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             },
             "thickness": {
               "type": "string",
@@ -231,7 +241,8 @@
                   "title": "9 V block"
                 }
               ],
-              "x-solidcraft-section": "Cell & orientation"
+              "x-solidcraft-section": "Cell & orientation",
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             },
             "orientation": {
               "type": "string",
@@ -311,25 +322,31 @@
               "oneOf": [
                 {
                   "const": "oled-096",
-                  "title": "0.96 inch I2C OLED module"
+                  "title": "0.96 inch I2C OLED module",
+                  "x-solidcraft-image": "choices/display-oled-096.png"
                 },
                 {
                   "const": "oled-130",
-                  "title": "1.3 inch OLED module"
+                  "title": "1.3 inch OLED module",
+                  "x-solidcraft-image": "choices/display-oled-130.png"
                 },
                 {
                   "const": "lcd-1602",
-                  "title": "16x2 character LCD module"
+                  "title": "16x2 character LCD module",
+                  "x-solidcraft-image": "choices/display-lcd-1602.png"
                 },
                 {
                   "const": "lcd-2004",
-                  "title": "20x4 character LCD module"
+                  "title": "20x4 character LCD module",
+                  "x-solidcraft-image": "choices/display-lcd-2004.png"
                 },
                 {
                   "const": "tft-28",
-                  "title": "2.8 inch SPI TFT module"
+                  "title": "2.8 inch SPI TFT module",
+                  "x-solidcraft-image": "choices/display-tft-28.png"
                 }
-              ]
+              ],
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             }
           },
           "x-solidcraft-submit-label": "Place Display",
@@ -351,18 +368,22 @@
               "oneOf": [
                 {
                   "const": "nema-14",
-                  "title": "NEMA 14"
+                  "title": "NEMA 14",
+                  "x-solidcraft-image": "choices/stepper-nema-14.png"
                 },
                 {
                   "const": "nema-17",
-                  "title": "NEMA 17"
+                  "title": "NEMA 17",
+                  "x-solidcraft-image": "choices/stepper-nema-17.png"
                 },
                 {
                   "const": "nema-23",
-                  "title": "NEMA 23"
+                  "title": "NEMA 23",
+                  "x-solidcraft-image": "choices/stepper-nema-23.png"
                 }
               ],
-              "x-solidcraft-section": "Motor frame"
+              "x-solidcraft-section": "Motor frame",
+              "x-solidcraft-help": "https://github.com/Hainlein4711/solidcraft-reference-parts#readme"
             },
             "body_length": {
               "type": "number",

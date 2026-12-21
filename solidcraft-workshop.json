@@ -3,7 +3,7 @@
   "id": "reference-parts",
   "name": "Reference Parts",
   "kind": "plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "licence": "Apache-2.0",
   "min_app_version": "0.68.0",
   "summary": "Design enclosures and mounts around real parts: true-size Pi, Arduino, ESP32, fan, battery, display and NEMA stepper placeholders with holes and keep-outs.",
@@ -24,7 +24,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "reference-parts-0.1.0.zip",
+      "asset": "reference-parts-0.1.1.zip",
       "role": "package"
     },
     {
