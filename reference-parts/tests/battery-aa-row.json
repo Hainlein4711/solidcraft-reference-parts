@@ -1,0 +1,22 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "14500",
+    "count": 4
+  },
+  "expect": {
+    "model": {
+      "body_count": 4
+    },
+    "reply": {
+      "result": {
+        "bodies": [
+          "14500 / AA cell 1 (reference, do not print)",
+          "14500 / AA cell 2 (reference, do not print)",
+          "14500 / AA cell 3 (reference, do not print)",
+          "14500 / AA cell 4 (reference, do not print)"
+        ]
+      }
+    }
+  }
+}

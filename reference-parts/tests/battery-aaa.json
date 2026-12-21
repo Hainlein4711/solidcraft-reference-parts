@@ -1,0 +1,18 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "aaa"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "bodies": [
+          "AAA cell (reference, do not print)"
+        ]
+      }
+    }
+  }
+}

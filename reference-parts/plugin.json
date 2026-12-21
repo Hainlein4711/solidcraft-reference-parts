@@ -1,0 +1,420 @@
+{
+  "id": "reference-parts",
+  "name": "Reference Parts",
+  "version": "0.1.0",
+  "min_host_version": "0.68.0",
+  "description": "Dimensionally accurate placeholder bodies of common electronics - boards, fans, batteries, displays, NEMA steppers - with holes and connector keep-outs, to design enclosures and mounts around.",
+  "capabilities": [
+    "commands@0.2"
+  ],
+  "updates": {
+    "github": "Hainlein4711/solidcraft-reference-parts"
+  },
+  "runtime": {
+    "module": "reference-parts.wasm",
+    "commands": [
+      "inspect.measure",
+      "solid.box",
+      "solid.cylinder",
+      "solid.extrude",
+      "sketch.create",
+      "sketch.rectangle.rounded",
+      "sketch.rectangle.two_point",
+      "sketch.line",
+      "sketch.finish",
+      "view.fit"
+    ],
+    "ribbon_groups": [
+      {
+        "label": "Reference Parts",
+        "entries": [
+          "board",
+          "fan",
+          "battery",
+          "display",
+          "stepper"
+        ],
+        "icon": "icons/reference-parts.svg"
+      }
+    ],
+    "entries": [
+      {
+        "name": "board",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Electronics board",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "title": "Board",
+              "default": "rpi-5",
+              "oneOf": [
+                {
+                  "const": "rpi-5",
+                  "title": "Raspberry Pi 5 (reference model)"
+                },
+                {
+                  "const": "rpi-4b",
+                  "title": "Raspberry Pi 4 Model B (reference model)"
+                },
+                {
+                  "const": "rpi-zero-2w",
+                  "title": "Raspberry Pi Zero 2 W (reference model)"
+                },
+                {
+                  "const": "rpi-pico",
+                  "title": "Raspberry Pi Pico (reference model)"
+                },
+                {
+                  "const": "arduino-uno-r3",
+                  "title": "Arduino Uno R3 (reference model)"
+                },
+                {
+                  "const": "arduino-nano",
+                  "title": "Arduino Nano (reference model)"
+                },
+                {
+                  "const": "esp32-devkitc",
+                  "title": "ESP32-DevKitC V4 (reference model)"
+                }
+              ],
+              "x-solidcraft-section": "Board & keep-outs"
+            },
+            "components": {
+              "type": "boolean",
+              "title": "Connector keep-out blocks",
+              "default": true
+            },
+            "keepout_clearance": {
+              "type": "number",
+              "title": "Keep-out clearance",
+              "unit": "mm",
+              "default": 0,
+              "minimum": 0,
+              "maximum": 5,
+              "x-solidcraft-visible-when": {
+                "field": "components",
+                "eq": true
+              }
+            }
+          },
+          "x-solidcraft-submit-label": "Place Board",
+          "x-solidcraft-icon": "icons/board.svg"
+        }
+      },
+      {
+        "name": "fan",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Axial fan",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "size": {
+              "type": "string",
+              "title": "Fan size",
+              "default": "120",
+              "oneOf": [
+                {
+                  "const": "40",
+                  "title": "40 mm"
+                },
+                {
+                  "const": "50",
+                  "title": "50 mm"
+                },
+                {
+                  "const": "60",
+                  "title": "60 mm"
+                },
+                {
+                  "const": "70",
+                  "title": "70 mm"
+                },
+                {
+                  "const": "80",
+                  "title": "80 mm"
+                },
+                {
+                  "const": "92",
+                  "title": "92 mm"
+                },
+                {
+                  "const": "120",
+                  "title": "120 mm"
+                },
+                {
+                  "const": "140",
+                  "title": "140 mm"
+                }
+              ],
+              "x-solidcraft-section": "Fan dimensions"
+            },
+            "thickness": {
+              "type": "string",
+              "title": "Frame thickness",
+              "default": "25",
+              "oneOf": [
+                {
+                  "const": "10",
+                  "title": "10 mm"
+                },
+                {
+                  "const": "15",
+                  "title": "15 mm"
+                },
+                {
+                  "const": "20",
+                  "title": "20 mm"
+                },
+                {
+                  "const": "25",
+                  "title": "25 mm"
+                },
+                {
+                  "const": "38",
+                  "title": "38 mm"
+                }
+              ]
+            },
+            "hub": {
+              "type": "boolean",
+              "title": "Solid hub with struts",
+              "default": true
+            }
+          },
+          "x-solidcraft-submit-label": "Place Fan",
+          "x-solidcraft-icon": "icons/fan.svg"
+        }
+      },
+      {
+        "name": "battery",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Battery or pack",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "title": "Cell",
+              "default": "18650",
+              "oneOf": [
+                {
+                  "const": "18650",
+                  "title": "18650"
+                },
+                {
+                  "const": "21700",
+                  "title": "21700"
+                },
+                {
+                  "const": "14500",
+                  "title": "14500 / AA"
+                },
+                {
+                  "const": "aaa",
+                  "title": "AAA"
+                },
+                {
+                  "const": "cr2032",
+                  "title": "CR2032 coin cell"
+                },
+                {
+                  "const": "cr2025",
+                  "title": "CR2025 coin cell"
+                },
+                {
+                  "const": "9v",
+                  "title": "9 V block"
+                }
+              ],
+              "x-solidcraft-section": "Cell & orientation"
+            },
+            "orientation": {
+              "type": "string",
+              "title": "Orientation",
+              "default": "standing",
+              "oneOf": [
+                {
+                  "const": "standing",
+                  "title": "Standing (positive terminal up)"
+                },
+                {
+                  "const": "lying",
+                  "title": "Lying (positive terminal towards +X)"
+                }
+              ]
+            },
+            "count": {
+              "type": "integer",
+              "title": "Number of cells",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 24,
+              "x-solidcraft-section": "Pack layout"
+            },
+            "layout": {
+              "type": "string",
+              "title": "Pack layout",
+              "default": "row",
+              "oneOf": [
+                {
+                  "const": "row",
+                  "title": "Row"
+                },
+                {
+                  "const": "grid",
+                  "title": "Grid"
+                }
+              ]
+            },
+            "columns": {
+              "type": "integer",
+              "title": "Cells per grid row (0 = automatic)",
+              "default": 0,
+              "minimum": 0,
+              "maximum": 24,
+              "x-solidcraft-visible-when": {
+                "field": "layout",
+                "eq": "grid"
+              }
+            },
+            "spacing": {
+              "type": "number",
+              "title": "Gap between cells",
+              "unit": "mm",
+              "default": 0.5,
+              "minimum": 0,
+              "maximum": 20
+            }
+          },
+          "x-solidcraft-submit-label": "Place Battery",
+          "x-solidcraft-icon": "icons/battery.svg",
+          "x-solidcraft-sections": "collapsible"
+        }
+      },
+      {
+        "name": "display",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Display module",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "title": "Display",
+              "default": "lcd-1602",
+              "oneOf": [
+                {
+                  "const": "oled-096",
+                  "title": "0.96 inch I2C OLED module"
+                },
+                {
+                  "const": "oled-130",
+                  "title": "1.3 inch OLED module"
+                },
+                {
+                  "const": "lcd-1602",
+                  "title": "16x2 character LCD module"
+                },
+                {
+                  "const": "lcd-2004",
+                  "title": "20x4 character LCD module"
+                },
+                {
+                  "const": "tft-28",
+                  "title": "2.8 inch SPI TFT module"
+                }
+              ]
+            }
+          },
+          "x-solidcraft-submit-label": "Place Display",
+          "x-solidcraft-icon": "icons/display.svg"
+        }
+      },
+      {
+        "name": "stepper",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Stepper motor",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "title": "Motor size",
+              "default": "nema-17",
+              "oneOf": [
+                {
+                  "const": "nema-14",
+                  "title": "NEMA 14"
+                },
+                {
+                  "const": "nema-17",
+                  "title": "NEMA 17"
+                },
+                {
+                  "const": "nema-23",
+                  "title": "NEMA 23"
+                }
+              ],
+              "x-solidcraft-section": "Motor frame"
+            },
+            "body_length": {
+              "type": "number",
+              "title": "Body length (0 = standard)",
+              "unit": "mm",
+              "default": 0,
+              "minimum": 0,
+              "maximum": 150
+            },
+            "shaft": {
+              "type": "string",
+              "title": "Shaft diameter",
+              "default": "standard",
+              "oneOf": [
+                {
+                  "const": "standard",
+                  "title": "Standard for the size"
+                },
+                {
+                  "const": "5",
+                  "title": "5 mm"
+                },
+                {
+                  "const": "6.35",
+                  "title": "6.35 mm (1/4 inch)"
+                },
+                {
+                  "const": "8",
+                  "title": "8 mm"
+                }
+              ],
+              "x-solidcraft-section": "Shaft"
+            },
+            "shaft_length": {
+              "type": "number",
+              "title": "Shaft length from the face (0 = standard)",
+              "unit": "mm",
+              "default": 0,
+              "minimum": 0,
+              "maximum": 60
+            },
+            "d_flat": {
+              "type": "boolean",
+              "title": "D-flat on the shaft",
+              "default": true
+            }
+          },
+          "x-solidcraft-submit-label": "Place Stepper",
+          "x-solidcraft-icon": "icons/stepper.svg",
+          "x-solidcraft-sections": "collapsible"
+        }
+      }
+    ]
+  }
+}

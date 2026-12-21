@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Display Module</title>
+  <path d="M8 16 L56 16 L56 48 L8 48 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 22 L50 22 L50 42 L14 42 Z" fill="#b9ddf8" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="12" cy="20" r="1.5" fill="#e2e8ef"/>
+  <circle cx="52" cy="20" r="1.5" fill="#e2e8ef"/>
+  <circle cx="12" cy="44" r="1.5" fill="#e2e8ef"/>
+  <circle cx="52" cy="44" r="1.5" fill="#e2e8ef"/>
+</svg>

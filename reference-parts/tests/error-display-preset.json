@@ -1,0 +1,10 @@
+{
+  "entry": "display",
+  "params": {
+    "preset": "lcd-0802"
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "must be one of"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "arduino-nano"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "preset": "arduino-nano",
+        "components": 3
+      }
+    }
+  }
+}

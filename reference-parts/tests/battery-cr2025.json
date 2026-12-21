@@ -1,0 +1,20 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "cr2025"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "pack_size": [
+          20,
+          20,
+          2.5
+        ]
+      }
+    }
+  }
+}

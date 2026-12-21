@@ -1,0 +1,25 @@
+{
+  "entry": "display",
+  "params": {
+    "preset": "lcd-1602"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 20628.664
+      }
+    },
+    "reply": {
+      "result": {
+        "body": "16x2 character LCD module (reference, do not print)",
+        "viewing_area": [
+          66,
+          16
+        ],
+        "height": 11.1
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

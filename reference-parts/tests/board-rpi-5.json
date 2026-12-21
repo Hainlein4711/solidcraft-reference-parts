@@ -1,0 +1,48 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "rpi-5"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 23555.889
+      }
+    },
+    "reply": {
+      "result": {
+        "body": "Raspberry Pi 5 (reference, do not print)",
+        "pcb": [
+          85,
+          56,
+          1.6
+        ],
+        "components": 7,
+        "mounting_holes": [
+          {
+            "x": 3.5,
+            "y": 4.5,
+            "diameter": 2.7
+          },
+          {
+            "x": 61.5,
+            "y": 4.5,
+            "diameter": 2.7
+          },
+          {
+            "x": 3.5,
+            "y": 53.5,
+            "diameter": 2.7
+          },
+          {
+            "x": 61.5,
+            "y": 53.5,
+            "diameter": 2.7
+          }
+        ]
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

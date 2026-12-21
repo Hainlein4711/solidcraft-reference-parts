@@ -1,0 +1,22 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "21700",
+    "orientation": "lying",
+    "count": 2
+  },
+  "expect": {
+    "model": {
+      "body_count": 2
+    },
+    "reply": {
+      "result": {
+        "pack_size": [
+          70,
+          42.9,
+          21.2
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "arduino-uno-r3"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 11162.032
+      }
+    },
+    "reply": {
+      "result": {
+        "preset": "arduino-uno-r3",
+        "mounting_holes": [
+          {
+            "x": 20.57,
+            "y": 2.54,
+            "diameter": 3.2
+          },
+          {
+            "x": 21.84,
+            "y": 50.8,
+            "diameter": 3.2
+          },
+          {
+            "x": 72.64,
+            "y": 7.62,
+            "diameter": 3.2
+          },
+          {
+            "x": 72.64,
+            "y": 35.56,
+            "diameter": 3.2
+          }
+        ]
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

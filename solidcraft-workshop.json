@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "reference-parts",
+  "name": "Reference Parts",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.68.0",
+  "summary": "Design enclosures and mounts around real parts: true-size Pi, Arduino, ESP32, fan, battery, display and NEMA stepper placeholders with holes and keep-outs.",
+  "description": "README.md",
+  "category": "electronics",
+  "tags": [
+    "electronics",
+    "enclosure",
+    "raspberry-pi",
+    "arduino",
+    "esp32",
+    "fan",
+    "battery",
+    "display",
+    "stepper",
+    "reference"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "reference-parts-0.1.0.zip",
+      "role": "package"
+    },
+    {
+      "path": "images/workshop-card.png",
+      "role": "image"
+    },
+    {
+      "path": "images/board-rpi-5.png",
+      "role": "image"
+    },
+    {
+      "path": "images/board-uno-r3.png",
+      "role": "image"
+    },
+    {
+      "path": "images/fan-120.png",
+      "role": "image"
+    },
+    {
+      "path": "images/battery-18650-pack.png",
+      "role": "image"
+    },
+    {
+      "path": "images/display-lcd-1602.png",
+      "role": "image"
+    },
+    {
+      "path": "images/stepper-nema-17.png",
+      "role": "image"
+    }
+  ]
+}

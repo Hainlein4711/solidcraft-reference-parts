@@ -1,0 +1,17 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "rpi-4b"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "preset": "rpi-4b",
+        "components": 8
+      }
+    }
+  }
+}

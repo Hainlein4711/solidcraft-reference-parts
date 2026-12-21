@@ -1,0 +1,17 @@
+{
+  "entry": "stepper",
+  "params": {
+    "preset": "nema-14"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "face": 35.2,
+        "shaft_diameter": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Battery</title>
+  <path d="M18 18 L46 18 L46 52 L18 52 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26 12 L38 12 L38 18 L26 18 Z" fill="#f1d2af" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 28 L36 28" fill="none" stroke="#e2e8ef" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 24 L32 32" fill="none" stroke="#e2e8ef" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

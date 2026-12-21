@@ -1,0 +1,10 @@
+{
+  "entry": "battery",
+  "params": {
+    "count": 25
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "must be at most 24"
+  }
+}

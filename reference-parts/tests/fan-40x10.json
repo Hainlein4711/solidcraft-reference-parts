@@ -1,0 +1,17 @@
+{
+  "entry": "fan",
+  "params": {
+    "size": "40",
+    "thickness": "10"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "hole_spacing": 32
+      }
+    }
+  }
+}

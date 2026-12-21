@@ -1,0 +1,37 @@
+{
+  "entry": "stepper",
+  "params": {},
+  "expect": {
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 71341.272
+      }
+    },
+    "reply": {
+      "result": {
+        "body": "NEMA 17 stepper (reference, do not print)",
+        "total_height": 64,
+        "mounting_holes": [
+          [
+            5.65,
+            5.65
+          ],
+          [
+            36.65,
+            5.65
+          ],
+          [
+            36.65,
+            36.65
+          ],
+          [
+            5.65,
+            36.65
+          ]
+        ]
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

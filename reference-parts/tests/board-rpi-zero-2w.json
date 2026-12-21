@@ -1,0 +1,22 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "rpi-zero-2w"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "preset": "rpi-zero-2w",
+        "pcb": [
+          65,
+          30,
+          1.4
+        ],
+        "components": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "cr2032",
+    "count": 3
+  },
+  "expect": {
+    "model": {
+      "body_count": 3
+    },
+    "reply": {
+      "result": {
+        "pack_size": [
+          61,
+          20,
+          3.2
+        ]
+      }
+    }
+  }
+}

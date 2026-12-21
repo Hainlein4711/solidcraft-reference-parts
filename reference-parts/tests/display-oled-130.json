@@ -1,0 +1,16 @@
+{
+  "entry": "display",
+  "params": {
+    "preset": "oled-130"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "preset": "oled-130"
+      }
+    }
+  }
+}

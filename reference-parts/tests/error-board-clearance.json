@@ -1,0 +1,10 @@
+{
+  "entry": "board",
+  "params": {
+    "keepout_clearance": 6
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "must be at most 5"
+  }
+}

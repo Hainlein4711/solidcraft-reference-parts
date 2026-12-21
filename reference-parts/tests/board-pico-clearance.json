@@ -1,0 +1,19 @@
+{
+  "entry": "board",
+  "params": {
+    "preset": "rpi-pico",
+    "keepout_clearance": 1
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "preset": "rpi-pico",
+        "keepout_clearance": 1,
+        "components": 3
+      }
+    }
+  }
+}

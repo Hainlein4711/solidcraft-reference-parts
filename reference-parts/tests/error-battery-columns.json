@@ -1,0 +1,12 @@
+{
+  "entry": "battery",
+  "params": {
+    "count": 4,
+    "layout": "grid",
+    "columns": 5
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "must be at most count (4) or 0 for automatic"
+  }
+}

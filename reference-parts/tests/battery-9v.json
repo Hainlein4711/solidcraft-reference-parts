@@ -1,0 +1,22 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "9v"
+  },
+  "expect": {
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 21524.216
+      }
+    },
+    "reply": {
+      "result": {
+        "bodies": [
+          "9 V block (reference, do not print)"
+        ]
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

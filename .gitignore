@@ -1,0 +1,4 @@
+crate/target/
+reference-parts/reference-parts.wasm
+reference-parts.zip
+out/

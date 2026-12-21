@@ -1,0 +1,17 @@
+{
+  "entry": "fan",
+  "params": {},
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "body": "120 x 25 mm fan (reference, do not print)",
+        "hole_spacing": 105,
+        "hole_diameter": 4.3,
+        "hub": true
+      }
+    }
+  }
+}

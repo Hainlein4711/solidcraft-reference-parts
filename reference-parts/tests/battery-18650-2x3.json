@@ -1,0 +1,31 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "18650",
+    "count": 6,
+    "layout": "grid",
+    "columns": 3,
+    "spacing": 1
+  },
+  "expect": {
+    "model": {
+      "body_count": 6,
+      "total": {
+        "volume_mm3": 103521.761
+      }
+    },
+    "reply": {
+      "result": {
+        "count": 6,
+        "columns": 3,
+        "rows": 2,
+        "pack_size": [
+          57.5,
+          38,
+          65
+        ]
+      }
+    },
+    "tolerance": 0.0001
+  }
+}

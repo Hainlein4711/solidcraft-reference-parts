@@ -1,0 +1,11 @@
+{
+  "entry": "battery",
+  "params": {
+    "preset": "cr2032",
+    "orientation": "lying"
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "a coin cell always lies flat: choose standing"
+  }
+}

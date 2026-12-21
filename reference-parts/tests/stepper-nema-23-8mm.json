@@ -1,0 +1,21 @@
+{
+  "entry": "stepper",
+  "params": {
+    "preset": "nema-23",
+    "shaft": "8",
+    "d_flat": false,
+    "body_length": 76
+  },
+  "expect": {
+    "model": {
+      "body_count": 1
+    },
+    "reply": {
+      "result": {
+        "shaft_diameter": 8,
+        "body_length": 76,
+        "total_height": 97
+      }
+    }
+  }
+}

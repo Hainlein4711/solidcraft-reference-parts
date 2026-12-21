@@ -1,0 +1,10 @@
+{
+  "entry": "stepper",
+  "params": {
+    "shaft_length": 2
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "must be 0 (standard) or at least 5 mm"
+  }
+}
