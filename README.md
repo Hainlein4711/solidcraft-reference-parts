@@ -64,6 +64,13 @@ All five tools are in the **Reference Parts** drop-down. Each new part is placed
 
 `build.sh` runs the unit tests, builds the component, checks the package and runs its test cases (`reference-parts/tests`). `node scripts/check-docs.mjs` checks this README against the plugin, `node scripts/check-dialogs.mjs reference-parts` checks that SolidCraft can draw every dialog.
 
+## Works well with
+
+- **[KiCad PCB Importer](https://workshop.solidcraft.io/plugin/hainlein/kicad-import)** — Import custom `.kicad_pcb` boards alongside standard dev boards, fans, and displays.
+- **[Enclosures](https://workshop.solidcraft.io/plugin/hainlein/enclosures)** — Generate screw, snap-fit, sliding-lid, or DIN-rail cases sized around your parts.
+- **[Rack Maker](https://workshop.solidcraft.io/plugin/hainlein/rack-maker)** — Build 10-inch or 19-inch homelab carriers and panels for Raspberry Pi and SBCs.
+- **[FDM Mounts & Hardware](https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts)** — Add panel cutouts, bearing seats, and PCB snap clips directly onto your housings.
+
 ## Feedback
 
 Missing a board, a fan size or a display you use, or found a dimension that does not match your part? Leave a comment on the [SolidCraft Workshop page](https://workshop.solidcraft.io/plugin/hainlein/reference-parts) or open an issue on [GitHub Issues](https://github.com/Hainlein4711/solidcraft-reference-parts/issues). Every comment is read and answered.
