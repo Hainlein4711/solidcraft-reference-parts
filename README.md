@@ -46,6 +46,10 @@ All five tools are in the **Reference Parts** drop-down. Each new part is placed
 - **Display modules:** these modules are sold by many makers with small differences. The sizes are typical values (for example the 16x2 LCD: 80 × 36 mm PCB, holes 75 × 31 mm apart, 66 × 16 mm viewing area); measure your own module before a tight fit. Parts on the back of the PCB (pin headers, I2C backpacks, SD slot) are not drawn.
 - **NEMA steppers:** face 35.2 / 42.3 / 56.4 mm, hole spacing 26 / 31 / 47.14 mm, pilot Ø22 / 22 / 38.1 mm. Body lengths vary by model: set `body_length` to your motor's.
 
+## In SolidCraft
+
+![Reference Parts in SolidCraft](images/in-app.png)
+
 ## Previews
 
 | Raspberry Pi 5 | Arduino Uno R3 | 120 mm fan |
