@@ -3,7 +3,7 @@
   "id": "reference-parts",
   "name": "Reference Parts",
   "kind": "plugin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "licence": "Apache-2.0",
   "min_app_version": "0.68.0",
   "summary": "Design enclosures and mounts around real parts: true-size Pi, Arduino, ESP32, fan, battery, display and NEMA stepper placeholders with holes and keep-outs.",
@@ -24,7 +24,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "reference-parts-0.1.1.zip",
+      "asset": "reference-parts-0.1.2.zip",
       "role": "package"
     },
     {
@@ -54,6 +54,7 @@
     {
       "path": "images/stepper-nema-17.png",
       "role": "image"
-    }
+    },
+    { "path": "images/in-app.png", "role": "image" }
   ]
 }
