@@ -8,6 +8,7 @@ CLI="${SOLIDCRAFT_CLI:-solidcraft-cli}"
 wasm-tools component new crate/target/wasm32-unknown-unknown/release/reference_parts.wasm -o reference-parts/reference-parts.wasm
 "$CLI" plugin check reference-parts
 "$CLI" plugin test reference-parts --require-cases
+SOLIDCRAFT_CLI="$CLI" node scripts/check-reuse.mjs reference-parts
 rm -f reference-parts.zip
 (cd reference-parts && zip -rq ../reference-parts.zip plugin.json reference-parts.wasm icons choices)
 echo "done: reference-parts.zip"
