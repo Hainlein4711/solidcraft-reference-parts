@@ -5,39 +5,45 @@ mod board;
 mod common;
 mod display;
 mod fan;
+mod host;
 mod stepper;
 
 #[cfg(target_arch = "wasm32")]
 mod component {
     wit_bindgen::generate!({ path: "wit", world: "command-plugin" });
 
-    use craft::plugin::commands;
     use craft::plugin::types::{FieldFailure, PluginError};
     use exports::craft::plugin::entry::Guest;
     use serde_json::{Value, json};
 
     use crate::common::{self, PlanError, Step};
+    use crate::host::commands;
     use crate::{battery, board, display, fan, stepper};
 
     struct Plugin;
 
     impl Guest for Plugin {
         fn execute(entry: String, params: String) -> Result<String, PluginError> {
-            let params: Value =
-                serde_json::from_str(&params).map_err(|e| invalid("params", e.to_string()))?;
-            let result = match entry.as_str() {
-                "board" => run_board(&params),
-                "fan" => run_fan(&params),
-                "battery" => run_battery(&params),
-                "display" => run_display(&params),
-                "stepper" => run_stepper(&params),
-                other => Err(invalid("entry", format!("unknown entry: {other}"))),
-            };
-            if result.is_ok() {
-                let _ = commands::run("view.fit", "{}");
-            }
-            result
+            commands::start();
+            run_entry(&entry, &params).map_err(|e| commands::name_field(&entry, e))
         }
+    }
+
+    fn run_entry(entry: &str, params: &str) -> Result<String, PluginError> {
+        let params: Value =
+            serde_json::from_str(params).map_err(|e| invalid("params", e.to_string()))?;
+        let result = match entry {
+            "board" => run_board(&params),
+            "fan" => run_fan(&params),
+            "battery" => run_battery(&params),
+            "display" => run_display(&params),
+            "stepper" => run_stepper(&params),
+            other => Err(invalid("entry", format!("unknown entry: {other}"))),
+        };
+        if result.is_ok() {
+            let _ = commands::run("view.fit", "{}");
+        }
+        result
     }
 
     /// Runs the steps in order. `names` holds each part's expected body name; a step that
