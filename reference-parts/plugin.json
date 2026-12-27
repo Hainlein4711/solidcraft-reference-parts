@@ -1,7 +1,7 @@
 {
   "id": "reference-parts",
   "name": "Reference Parts",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "min_host_version": "0.68.0",
   "description": "Dimensionally accurate placeholder bodies of common electronics - boards, fans, batteries, displays, NEMA steppers - with holes and connector keep-outs, to design enclosures and mounts around.",
   "capabilities": [
@@ -24,6 +24,11 @@
       "sketch.finish",
       "view.fit"
     ],
+    "limits": {
+      "fuel": 1000000000,
+      "memory_mib": 64,
+      "deadline_ms": 5000
+    },
     "ribbon_groups": [
       {
         "label": "Reference Parts",
