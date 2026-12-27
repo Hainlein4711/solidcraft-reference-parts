@@ -1,7 +1,7 @@
 {
   "id": "reference-parts",
   "name": "Reference Parts",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "min_host_version": "0.68.0",
   "description": "Dimensionally accurate placeholder bodies of common electronics - boards, fans, batteries, displays, NEMA steppers - with holes and connector keep-outs, to design enclosures and mounts around.",
   "capabilities": [
@@ -54,6 +54,7 @@
             "preset": {
               "type": "string",
               "title": "Board",
+              "description": "The board to create, with its outline, mounting holes and connectors.",
               "default": "rpi-5",
               "oneOf": [
                 {
@@ -98,11 +99,13 @@
             "components": {
               "type": "boolean",
               "title": "Connector keep-out blocks",
+              "description": "Adds blocks for the connectors, so you can plan the openings of a case. Off creates only the board.",
               "default": true
             },
             "keepout_clearance": {
               "type": "number",
               "title": "Keep-out clearance",
+              "description": "Makes the connector blocks larger to leave room for plugs. 0 uses the plain size.",
               "unit": "mm",
               "default": 0,
               "minimum": 0,
@@ -129,6 +132,7 @@
             "size": {
               "type": "string",
               "title": "Fan size",
+              "description": "Outside width of the square frame. It also sets the mounting holes.",
               "default": "120",
               "oneOf": [
                 {
@@ -170,6 +174,7 @@
             "thickness": {
               "type": "string",
               "title": "Frame thickness",
+              "description": "Depth of the fan. Not every size comes in every thickness.",
               "default": "25",
               "oneOf": [
                 {
@@ -197,6 +202,7 @@
             "hub": {
               "type": "boolean",
               "title": "Solid hub with struts",
+              "description": "Adds the motor in the middle and two struts. Off leaves an open ring.",
               "default": true
             }
           },
@@ -215,6 +221,7 @@
             "preset": {
               "type": "string",
               "title": "Cell",
+              "description": "The cell to create, in its standard size.",
               "default": "18650",
               "oneOf": [
                 {
@@ -252,6 +259,7 @@
             "orientation": {
               "type": "string",
               "title": "Orientation",
+              "description": "Whether the cells stand upright or lie on their side. Coin cells can only stand.",
               "default": "standing",
               "oneOf": [
                 {
@@ -267,6 +275,7 @@
             "count": {
               "type": "integer",
               "title": "Number of cells",
+              "description": "Number of cells in the pack. Each cell becomes its own body.",
               "default": 1,
               "minimum": 1,
               "maximum": 24,
@@ -275,6 +284,7 @@
             "layout": {
               "type": "string",
               "title": "Pack layout",
+              "description": "Puts the cells in one row or in several rows.",
               "default": "row",
               "oneOf": [
                 {
@@ -290,6 +300,7 @@
             "columns": {
               "type": "integer",
               "title": "Cells per grid row (0 = automatic)",
+              "description": "Cells in one row of the grid. 0 makes the grid as square as possible.",
               "default": 0,
               "minimum": 0,
               "maximum": 24,
@@ -301,6 +312,7 @@
             "spacing": {
               "type": "number",
               "title": "Gap between cells",
+              "description": "Free space between neighbouring cells.",
               "unit": "mm",
               "default": 0.5,
               "minimum": 0,
@@ -323,6 +335,7 @@
             "preset": {
               "type": "string",
               "title": "Display",
+              "description": "The display module to create, with its mounting holes and viewing area.",
               "default": "lcd-1602",
               "oneOf": [
                 {
@@ -369,6 +382,7 @@
             "preset": {
               "type": "string",
               "title": "Motor size",
+              "description": "Frame size of the motor. It sets the body, the front boss and the mounting holes.",
               "default": "nema-17",
               "oneOf": [
                 {
@@ -393,6 +407,7 @@
             "body_length": {
               "type": "number",
               "title": "Body length (0 = standard)",
+              "description": "Length of the motor without the shaft. 0 uses the standard length, otherwise at least 15 mm.",
               "unit": "mm",
               "default": 0,
               "minimum": 0,
@@ -401,6 +416,7 @@
             "shaft": {
               "type": "string",
               "title": "Shaft diameter",
+              "description": "Diameter of the motor shaft.",
               "default": "standard",
               "oneOf": [
                 {
@@ -425,6 +441,7 @@
             "shaft_length": {
               "type": "number",
               "title": "Shaft length from the face (0 = standard)",
+              "description": "How far the shaft stands out from the mounting face. 0 uses the standard length.",
               "unit": "mm",
               "default": 0,
               "minimum": 0,
@@ -433,6 +450,7 @@
             "d_flat": {
               "type": "boolean",
               "title": "D-flat on the shaft",
+              "description": "Adds the flat side found on many motor shafts.",
               "default": true
             }
           },
